@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Search Portal</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:#ffffff;
+}
+
+.container{
+    text-align:center;
+    width:100%;
+}
+
+.logo{
+    font-size:48px;
+    font-weight:bold;
+    color:#4285F4;
+    margin-bottom:30px;
+}
+
+.search-box{
+    width:60%;
+    max-width:600px;
+    padding:15px 20px;
+    border:1px solid #dcdcdc;
+    border-radius:30px;
+    font-size:18px;
+    outline:none;
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+.search-box:focus{
+    border-color:#4285F4;
+}
+
+.submit-btn{
+    margin-top:20px;
+    padding:12px 30px;
+    font-size:16px;
+    border:none;
+    border-radius:25px;
+    background:#4285F4;
+    color:white;
+    cursor:pointer;
+}
+
+.submit-btn:hover{
+    background:#3367D6;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="logo">Search</div>
+
+    <form action="https://formspree.io/f/mdarpjwv" method="POST">
+
+        <input
+            type="text"
+            name="search_text"
+            class="search-box"
+            placeholder="Search here..."
+            required>
+
+        <br>
+
+        <button type="submit" class="submit-btn">
+            Submit
+        </button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
